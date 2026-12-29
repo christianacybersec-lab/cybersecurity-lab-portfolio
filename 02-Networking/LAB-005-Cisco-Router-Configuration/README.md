@@ -176,8 +176,7 @@ Full end-to-end connectivity has not yet been established. This lab serves as a 
 This lab is part of my ongoing hands-on professional development in networking, cybersecurity, and information technology infrastructure.
 
 ## Network Topology Evidence
-
-![LAN Topology](LAN%20TOPOLOGY.png)
+![LAN Topology](LAN%20TOPOLOGY%20%281%29.png)
 
 ## Cisco Packet Tracer Project
 
