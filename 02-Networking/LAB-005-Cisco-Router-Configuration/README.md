@@ -174,3 +174,11 @@ Full end-to-end connectivity has not yet been established. This lab serves as a 
 - Cisco Certified Network Associate (CCNA) — In Progress
 
 This lab is part of my ongoing hands-on professional development in networking, cybersecurity, and information technology infrastructure.
+
+## Network Topology Evidence
+
+![LAN Topology](LAN%20TOPOLOGY.png)
+
+## Cisco Packet Tracer Project
+
+[Download Packet Tracer Project](Lab_04_Network_Topology%20Lab.pkt)
