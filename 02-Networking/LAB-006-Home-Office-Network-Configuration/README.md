@@ -33,3 +33,11 @@ Successfully established network connectivity between devices. Connectivity test
 
 ## Key Takeaways
 This lab strengthened my practical understanding of local area networking, static IP addressing, network device connectivity, printer integration, and basic network troubleshooting.
+
+## Home Office Network Topology
+
+![Home Office Network](LAN%20Homelab%20%281%29.png)
+
+## Packet Flow Simulation
+
+![Packet Flow Simulation](Packet-Flow-Simulation%20%281%29.png)
