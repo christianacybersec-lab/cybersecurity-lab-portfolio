@@ -48,6 +48,10 @@ This exercise helped me understand how email metadata can support a phishing inv
 
 I also learned that identifying the sending server and examining linked domains are useful steps when determining whether an email is legitimate.
 
+## Lab Completion Evidence
+
+![LetsDefend Phishing Analyzer Completion Badge](PHISHING%20SIMULATOR%20002%20%281%29.png)
+
 ## Outcome
 
 Successfully completed the LetsDefend Phishing Email challenge and earned the **Phishing Analyzer** badge.
