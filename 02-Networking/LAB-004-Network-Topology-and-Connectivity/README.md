@@ -38,3 +38,7 @@ Successfully established active links within two separate network segments. End-
 
 ## Lessons Learned
 Network connectivity depends on proper cabling, device power, interface status and configuration. Active physical links alone do not guarantee successful end-to-end communication.
+
+## Network Topology Evidence
+
+![Network Topology](Network-Topology.png)
