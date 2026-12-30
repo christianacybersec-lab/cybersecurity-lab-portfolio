@@ -71,3 +71,12 @@ Completed a simulated cybersecurity risk assessment and developed a structured r
 ## Disclaimer
 
 This project is a simulated educational exercise. No real patient information, production systems, or confidential organizational data were used.
+
+## Risk Assessment Documentation
+
+The completed risk register includes risk identification,
+likelihood and impact assessments, risk scoring,
+recommended mitigation strategies, investigative questions,
+assumptions, limitations, and lessons learned.
+
+[View Completed Cedar Valley Healthcare Risk Register](https://docs.google.com/spreadsheets/d/1vJ5XXZIY-AFV0gFIFWAt7751f0fe9lZtOxWuV8X53Uc/edit?usp=sharing)
