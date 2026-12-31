@@ -17,6 +17,7 @@ demonstrating practical technical and analytical skills.
 - LAB-001 — SOC Alert Triage
 - LAB-002 — Wireshark Network Traffic Analysis
 - LAB-003 — Phishing Email Analysis
+- [LAB-008 — AWS Cloud Forensics (CyberDefenders)](./Lab-007-AWS-Cloud-Forensics)
 
 ### [02 — Networking](./02-Networking)
 
