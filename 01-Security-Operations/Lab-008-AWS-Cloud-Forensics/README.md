@@ -1,5 +1,4 @@
-# Lab 007 — AWS Cloud Forensics
-
+# Lab 008 — AWS Cloud Forensics
 ## Project Overview
 Completed the CyberDefenders AWSRaid Blue Team Lab, investigating a simulated AWS cloud security incident through CloudTrail log analysis using Splunk.
 
